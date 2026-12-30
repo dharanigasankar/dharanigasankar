@@ -11,10 +11,10 @@
 <h1 align="center">Hey there! I'm Dharaniga 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=FF69B4&center=true&vCenter=true&width=520&lines=Full+Stack+Developer;Frontend+Developer;React.js+Developer;Java+Programmer;Problem+Solver;Tech+Enthusiast" alt="Full Stack Developer, Frontend Developer, React.js Developer, Java Programmer, Problem Solver, Tech Enthusiast" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=FF69B4&center=true&vCenter=true&width=520&lines=Aspiring+AI%2FML+Engineer;Software+Developer;Frontend+Developer;Problem+Solver;Tech+Enthusiast" alt="Aspiring AI/ML Engineer, Software Developer, Frontend Developer, Problem Solver, Tech Enthusiast" />
 </p>
 
-<p align="center"><em>Curious by default. I learn by building.</em></p>
+<p align="center"><em>Aspiring AI/ML engineer building practical projects with machine learning, LLMs and clean code.</em></p>
 
 <p align="center">
   <img height="24" src="https://img.shields.io/github/followers/dharanigasankar?style=flat-square&color=EF93C4&labelColor=4A1F38&logo=github" alt="GitHub followers" />
@@ -28,17 +28,15 @@
 <tr>
 <td width="65%" valign="top">
 
-Hi, I'm **Dharaniga**. I like turning ideas into things people can click, and I learn best by building them.
+Hi, I'm **Dharaniga**, a second-year Computer Science and Engineering student in Chennai. I got into AI because I like turning messy problems into working systems, whether that's a model that predicts something useful or an app people can use.
 
-<!-- HIDDEN UNTIL FILLED IN: about me details
-- 🎓 **Studying:** [YOUR_EDUCATION] at [YOUR_COLLEGE]
-- 💻 **I enjoy:** [YOUR_PROGRAMMING_INTERESTS]
-- 🌱 **Learning right now:** [TECHNOLOGIES_YOU_ARE_LEARNING]
-- 🛠️ **Working on:** [YOUR_CURRENT_PROJECT]
-- 🎯 **Aiming for:** [YOUR_CAREER_GOAL]
-- 🎨 **Off the keyboard:** [YOUR_PERSONAL_INTERESTS]
-- 🔗 **Portfolio:** [YOUR_WEBSITE_URL]
--->
+- 🎓 **Studying:** BE CSE at Saveetha Engineering College (Year II of 4)
+- 💼 **Experience:** Junior Frontend Web Developer Intern, Accesco Living Pvt. Ltd., Bangalore (2026)
+- 🌱 **Learning:** Data Structures and Algorithms, Machine Learning, Generative AI
+- 💡 **Interests:** Artificial Intelligence, Full-Stack Development, Problem Solving
+- 🎯 **Aiming for:** AI Engineer, AIML Engineer and Software Developer roles
+- 🤝 **Open to:** internships and entry-level roles
+- 🔗 **Portfolio:** [dharanigas.vercel.app](https://dharanigas.vercel.app/)
 
 </td>
 <td width="35%" align="center" valign="middle">
@@ -153,7 +151,7 @@ Hi, I'm **Dharaniga**. I like turning ideas into things people can click, and I 
 </picture>
 </p>
 
-<!-- HIDDEN UNTIL FILLED IN: projects, achievements and coding profiles
+<!-- HIDDEN UNTIL FILLED IN: projects
 <p align="center"><img src="assets/chapter-projects.svg" width="100%" alt="Featured projects" /></p>
 
 <table>
@@ -194,41 +192,34 @@ Hi, I'm **Dharaniga**. I like turning ideas into things people can click, and I 
 </td>
 </tr>
 </table>
+-->
 
 <p align="center"><img src="assets/chapter-wins.svg" width="100%" alt="Coding activity and achievements" /></p>
 
 <p align="center">
-<a href="https://leetcode.com/u/[LEETCODE_ID]/"><img src="https://img.shields.io/badge/LeetCode-profile-EF93C4?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=4A1F38" alt="LeetCode profile" /></a>
-<a href="https://www.hackerrank.com/profile/[HACKERRANK_ID]"><img src="https://img.shields.io/badge/HackerRank-profile-EF93C4?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=4A1F38" alt="HackerRank profile" /></a>
-<a href="https://www.geeksforgeeks.org/user/[GFG_ID]/"><img src="https://img.shields.io/badge/GeeksforGeeks-profile-EF93C4?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=4A1F38" alt="GeeksforGeeks profile" /></a>
+<a href="https://leetcode.com/u/Dharani_codes/"><img src="https://img.shields.io/badge/LeetCode-Dharani__codes-EF93C4?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=4A1F38" alt="LeetCode profile" /></a>
 </p>
 
 <div align="center">
 
 | Sticker | What it's for |
 |:--|:--|
-| 🧩 Problem solving | [YOUR_PROBLEM_SOLVING_ACHIEVEMENT] |
-| 📜 Certification | [CERTIFICATE_NAME], [ISSUER] |
-| 🚀 Hackathon | [HACKATHON_NAME], [YOUR_ROLE_OR_RESULT] |
-| 🌱 Milestone | [YOUR_LEARNING_MILESTONE] |
+| 🧩 Problem solving | LeetCode 50 Days Badge (2026) |
+| 💼 Internship | Completion certificate, Accesco Living Pvt. Ltd. (2026) |
+| 📜 Certification | Full Stack Web Development with AI, Internshala Training (2026) |
 
 </div>
--->
 
 <p align="center"><img src="assets/chapter-connect.svg" width="100%" alt="Connect with me" /></p>
 
 <p align="center">
+<a href="https://dharanigas.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-visit-FF69B4?style=for-the-badge&labelColor=4A1F38" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/dharaniga-sankar/"><img src="https://img.shields.io/badge/in-LinkedIn-EF93C4?style=for-the-badge&labelColor=4A1F38" alt="LinkedIn" /></a>
 <a href="https://github.com/dharanigasankar"><img src="https://img.shields.io/badge/GitHub-follow-FF69B4?style=for-the-badge&logo=github&logoColor=white&labelColor=4A1F38" alt="GitHub" /></a>
+<a href="https://leetcode.com/u/Dharani_codes/"><img src="https://img.shields.io/badge/LeetCode-solve-EF93C4?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=4A1F38" alt="LeetCode" /></a>
+<a href="mailto:dharanigas.offcl@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-FF69B4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=4A1F38" alt="Email" /></a>
 </p>
 
-<!-- HIDDEN UNTIL FILLED IN: social links. Move each line you use up next to the GitHub badge.
-<a href="[YOUR_LINKEDIN_URL]"><img src="https://img.shields.io/badge/in-LinkedIn-EF93C4?style=for-the-badge&labelColor=4A1F38" alt="LinkedIn" /></a>
-<a href="[YOUR_X_URL]"><img src="https://img.shields.io/badge/X-follow-EF93C4?style=for-the-badge&logo=x&logoColor=white&labelColor=4A1F38" alt="X" /></a>
-<a href="[YOUR_INSTAGRAM_URL]"><img src="https://img.shields.io/badge/Instagram-follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white&labelColor=4A1F38" alt="Instagram" /></a>
-<a href="[YOUR_TIKTOK_URL]"><img src="https://img.shields.io/badge/TikTok-follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=4A1F38" alt="TikTok" /></a>
-<a href="[YOUR_YOUTUBE_URL]"><img src="https://img.shields.io/badge/YouTube-watch-FF69B4?style=for-the-badge&logo=youtube&logoColor=white&labelColor=4A1F38" alt="YouTube" /></a>
-<a href="mailto:[YOUR_EMAIL]"><img src="https://img.shields.io/badge/Email-say%20hi-EF93C4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=4A1F38" alt="Email" /></a>
--->
 
 <p align="center">
   <sub>✿ you are visitor number ✿</sub><br />
